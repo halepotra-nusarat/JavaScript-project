@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav>
+        <a href="/">Home</a>
+    </nav>
+    <div class="container">
+        
+        <div><h1>BMI calculator</h1>
+        <form align="center">
+            <p>
+                <label>Height in CM:</label><input type="text" id="height">
+            </p>
+            <p>
+                <label>weight in CM:</label><input type="text" id="weight">
+            </p>
+            <button>Calculate</button>
+                </div>
+            <div id="result"></div>
+            <div id="weight-guide">
+                <h3>BMI weight guide</h3>
+                <p>Under Weight = Less than 18.6</p>
+                <p>Normal Range = 18.6 to 24.9</p>
+                <p>Over Weight = Greater than 24.9</p>
+            </div>
+        </form>    
+    </div>
+</body>
+<script src="bmi.js"></script>
+</html>
